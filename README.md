@@ -1,6 +1,6 @@
 # Car Dealership
 
-**SpringWebProiektua** is a web application for car dealership management, developed with **Java and Spring Boot**. The main goal of the project is to manage a vehicle catalog and allow users to register, log in, browse available cars, and make reservations.
+**Car Dealership** is a web application for car dealership management, developed with **Java and Spring Boot**. The main goal of the project is to manage a vehicle catalog and allow users to register, log in, browse available cars, and make reservations.
 
 This project was developed as a personal learning project to practice backend development, database management, and web application development with Spring Boot.
 
@@ -37,7 +37,7 @@ Make sure you have installed:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Foru42/SpringWebProiektua.git
+   git clone https://github.com/Foru42/Car_Dealership.git
    ```
 
 2. Open the project in your preferred Java IDE, such as IntelliJ IDEA, Eclipse, or Spring Tool Suite.
