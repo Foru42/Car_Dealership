@@ -1,4 +1,4 @@
-# SpringWebProiektua
+# Car Dealership
 
 **SpringWebProiektua** is a web application for car dealership management, developed with **Java and Spring Boot**. The main goal of the project is to manage a vehicle catalog and allow users to register, log in, browse available cars, and make reservations.
 
