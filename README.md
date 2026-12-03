@@ -65,4 +65,4 @@ This project helped me practise:
 
 ## Repository
 
-GitHub: [Foru42/SpringWebProiektua](https://github.com/Foru42/SpringWebProiektua)
+GitHub: [Foru42/Car_Dealership](https://github.com/Foru42/SpringWebProiektua)
